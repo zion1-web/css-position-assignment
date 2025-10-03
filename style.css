@@ -1,0 +1,41 @@
+    body {
+      height: 10cm;
+      background: #ffd5d5;
+      position: relative;
+    }
+
+    .box {
+      position: fixed;
+      padding: 10px 15px;
+      background: #ffd5d5;
+      color: rgb(0, 0, 0);
+      font-family:'Times New Roman', serif;
+      font-size: large;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+    .top-left {
+      top: 20px;
+      left: 20px;
+    }
+
+    .top-right {
+      top: 20px;
+      right: 20px;
+    }
+
+    .bottom-left {
+      bottom: 20px;
+      left: 20px;
+    }
+
+    .bottom-right {
+      bottom: 20px;
+      right: 20px;
+    }
+
+    .center {
+      top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+    }
